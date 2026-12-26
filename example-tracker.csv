@@ -1,0 +1,2 @@
+participant_code,area_code,exercise_id,format,sent_at,received_at,access_status,area_understood,action_understood,barrier_code
+EW-01,C1,DRILL-01,audio,2027-03-01T11:00+05:00,2027-03-01T11:05+05:00,independent,yes,no,action_unclear
